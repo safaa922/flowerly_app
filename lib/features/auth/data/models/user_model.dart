@@ -1,3 +1,4 @@
+import 'package:flowerly_app/config/entities/user_entity.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 part 'user_model.g.dart';
@@ -43,4 +44,20 @@ class User {
     factory User.fromJson(Map<String, dynamic> json) => _$UserFromJson(json);
 
     Map<String, dynamic> toJson() => _$UserToJson(this);
+
+     UserEntity toDomain() {
+    return UserEntity(
+      firstName: firstName,
+      lastName: lastName,
+      email: email,
+      gender: gender,
+      phone: phone,
+      photo: photo,
+      role: role,
+      wishlist: wishlist,
+      id: id,
+      addresses: addresses,
+      createdAt: createdAt,
+    );
+  }
 }
