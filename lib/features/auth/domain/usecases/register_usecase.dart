@@ -5,7 +5,7 @@ import 'package:flowerly_app/features/auth/domain/params/register_params.dart';
 import 'package:flowerly_app/features/auth/domain/repositories/auth_repository.dart';
 import 'package:injectable/injectable.dart';
 
-@lazySingleton
+@Injectable()
 class RegisterUsecase {
   final AuthRepository authRepository;
 

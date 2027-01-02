@@ -1,4 +1,3 @@
-
 import 'package:flowerly_app/config/base_response/base_response.dart';
 import 'package:flowerly_app/config/entities/user_entity.dart';
 import 'package:flowerly_app/core/constants/app_strings.dart';
@@ -9,7 +8,9 @@ import 'package:flowerly_app/features/auth/data/models/auth_response.dart';
 import 'package:flowerly_app/features/auth/data/models/register_request.dart';
 import 'package:flowerly_app/features/auth/domain/params/register_params.dart';
 import 'package:flowerly_app/features/auth/domain/repositories/auth_repository.dart';
+import 'package:injectable/injectable.dart';
 
+@LazySingleton(as: AuthRepository)
 class AuthRepositoryImp implements AuthRepository {
   AuthDatasource authDatasource;
   final TokenStorage tokenStorage;
