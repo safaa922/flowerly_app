@@ -15,12 +15,12 @@ Future<void> main() async {
 
   runApp(
     EasyLocalization(
-      supportedLocales: const [
+      supportedLocales:  [
         Locale(AppStrings.englishLangCode),
         Locale(AppStrings.arabicLangCode),
       ],
       path: AppAssetsPath.translationsPath,
-      fallbackLocale: const Locale(AppStrings.englishLangCode),
+      fallbackLocale:  Locale(AppStrings.englishLangCode),
       child: const FlowerlyApp(),
     ),
   );
