@@ -1,7 +1,7 @@
 import 'package:flowerly_app/core/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
-class AppTextTheme {
+abstract final class AppTextTheme {
   AppTextTheme._();
 
   static const TextStyle headline1 = TextStyle(

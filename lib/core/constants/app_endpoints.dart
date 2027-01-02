@@ -1,4 +1,4 @@
-class AppEndpoints {
+abstract final class AppEndpoints {
   AppEndpoints._();
 
   static const String baseUrl = 'https://flower.elevateegy.com/api/v1/';

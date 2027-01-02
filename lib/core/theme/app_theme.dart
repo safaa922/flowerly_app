@@ -2,7 +2,7 @@ import 'package:flowerly_app/core/theme/app_colors.dart';
 import 'package:flowerly_app/core/theme/app_text_theme.dart';
 import 'package:flutter/material.dart';
 
-class AppTheme {
+abstract final class AppTheme {
   AppTheme._();
 
   static final ThemeData lightTheme = ThemeData(

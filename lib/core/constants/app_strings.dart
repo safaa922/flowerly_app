@@ -1,4 +1,4 @@
-class AppStrings {
+abstract final class AppStrings {
   AppStrings._();
   
   //error messages
@@ -17,4 +17,6 @@ class AppStrings {
   static const String serverErrorMsg = "Server Error";
 
   static const String message = 'message';
+  static const String englishLangCode = 'en';
+  static const String arabicLangCode = 'ar';
 }
