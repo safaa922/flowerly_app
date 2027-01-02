@@ -1,5 +1,4 @@
 abstract final class AppStrings {
-  AppStrings._();
   
   //error messages
   static const String genericErrorMsg = 'something went wrong!';
